@@ -1,107 +1,173 @@
+<div align="center">
 
-<h1 align="center">Hello,there. I'm Immaculate Munde</h1>
-<p align="center">A Results-driven Full-stack Developer, Blockchain developer and UI/UX Designer with a strong foundation in Mathematics and Computer Science. I specialize in building scalable web and mobile applications, and I am passionate about solving real-world problems through technology</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14532D,100:22C55E&height=200&section=header&text=Immaculate%20Munde&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Full-stack%20%C2%B7%20Blockchain%20%C2%B7%20AI%20%C2%B7%20Nairobi&descSize=17&descAlignY=62&animation=fadeIn" alt="Immaculate Munde" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/immaculate-munde/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:immaculatemunde@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-green?logo=gmail" alt="Email" />
-  </a>
-  <a href="https://x.com/Imm9cul9t3" target="_blank">
-    <img src="https://img.shields.io/badge/X-Follow-black?logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/_.immaculat3_m._/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://calendly.com/immaculate-munde" target="_blank">
-    <img src="https://img.shields.io/badge/Calendly-Book_Meeting-006BFF?logo=calendly&logoColor=white" alt="Calendly" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Nairobi%2C_Kenya-EA4335?logo=googlemaps&logoColor=white" alt="Nairobi, Kenya" />
-</p>
+<a href="https://github.com/immaculate-munde">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=Welcome+to+my+GitHub+universe;Co-founder+and+CTO+at+MissFit+Tech;Turning+hard+problems+into+shipped+products;Building+African+fintech+and+AI+infrastructure" alt="Welcome to my GitHub universe" />
+</a>
 
----
+</div>
 
-## About Me
+<br/>
 
-I am a Results-driven **Full-stack Developer**, **Blockchain Developer**, and **UI/UX Designer** with a strong foundation in Mathematics and Computer Science. I specialize in building **scalable web applications**, and I am passionate about solving real-world problems through technology.
+<table align="center" width="100%">
+<tr>
+<td width="48%" valign="top">
 
----
+### Hey everyone, I'm Immaculate
 
-## Tech Stack
- <p align="center">
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Railway-%230B0D0E.svg?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
-  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java" />  
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
-  <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/FlutterFlow-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="FlutterFlow" />
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-</p>
+- Co-founder and CTO of [MissFit Tech](https://missfittech.com/), building AI-powered body measurements
+- BSc Mathematics and Computer Science student at JKUAT
+- Building web, mobile and blockchain products that solve real problems
+- Obsessed with African fintech rails and AI people can trust
+- Active in the Nairobi hackathon and tech community
+- Open to collaboration, mentorship and interesting problems
 
----
+<br/>
 
-## Featured Projects
+<img src="https://img.shields.io/badge/Nairobi-Kenya-22C55E?style=flat-square" />
+<a href="https://github.com/immaculate-munde?tab=followers"><img src="https://img.shields.io/github/followers/immaculate-munde?style=flat-square&color=14532D&label=Followers" /></a>
+<a href="https://github.com/immaculate-munde?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-4ADE80?style=flat-square&logo=github&logoColor=black" /></a>
 
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| [Guidemate](https://yourguidemate.top/) | A digital safe space and resource platform dedicated to women's safety and support. | Next.js, Blockchain, Escrow |
-| [MetroPorter](https://metroporters.com) | A logistics platform bringing interconnectivity in parcel delivery. | Next.js, Tailwind CSS, Supabase, Vercel |
-| [MissFit](https://missfittech.com/) | An app that helps you take precise body measurements using AI, no tape measure or tailor visit needed. | Next.js, TypeScript, Computer vision |
-| [TaskTide](https://tasktid.netlify.app/) | A student productivity p;atform for organizing notes, schedules, and group assignments | React, Firebase, Tailwind |
-| [Certified Dada](https://certified-dadas.vercel.app/) | A digital certificate signature system ensuring document authenticity and non-repudiation. | React, Node.js, Cryptography |
-| [AkiLimo](https://akilimo-mvp.vercel.app/) | An agritech solution providing data-driven farming advice and yield predictions. | Data Analytics, Python, Mobile |
----
+<br/><br/>
 
-## GitHub Stats
+<a href="mailto:immaculatemunde@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/immaculate-munde/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://x.com/Imm9cul9t3"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
+<a href="https://www.instagram.com/_.immaculat3_m._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+<a href="https://mundeimmaculate.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=flat-square&logo=vercel&logoColor=black" /></a>
+<a href="https://calendly.com/immaculate-munde"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=flat-square&logo=calendly&logoColor=white" /></a>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=immaculate-munde&show_icons=true&theme=tokyonight" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=immaculate-munde&theme=tokyonight" />
+</td>
+<td width="52%" valign="middle" align="center">
 
-</p>
+<img src="./assets/hero.svg" alt="Developer working at a desk" width="100%" />
 
----
+</td>
+</tr>
+</table>
 
-## Let's Connect
+<br/>
 
-If you’re a recruiter, mentor, or fellow learner, feel free to connect with me!
+<div align="center">
 
-- **LinkedIn:** [immaculate-munde](https://www.linkedin.com/in/immaculate-munde/)
-- **Email:** [immaculatemunde@gmail.com](mailto:immaculatemunde@gmail.com)
-- **Portfolio:** [munde](https://mundeimmaculate.vercel.app/)
-- **X (Twitter):** [@Imm9cul9t3](https://x.com/Imm9cul9t3)
-- **Instagram:** [@_.immaculat3_m._](https://www.instagram.com/_.immaculat3_m._/)
-- **Calendly:** [Book a meeting](https://calendly.com/immaculate-munde)
+### Featured Work
 
----
+</div>
 
->  _"Learning to code is learning to create and innovate; one line at a time."_
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://missfittech.com/">MissFit</a></h4>
+      <p>AI body measurements from your phone. No tape measure, no tailor visit. Built to cut fit-related returns for online fashion.</p>
+      <sub><b>Next.js / TypeScript / Computer Vision</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://yourguidemate.top/">Guidemate</a></h4>
+      <p>A digital safe space and resource platform for women's safety and support, with blockchain escrow behind it.</p>
+      <sub><b>Next.js / Blockchain / Escrow</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://metroporters.com">MetroPorter</a></h4>
+      <p>A logistics platform bringing interconnectivity to parcel delivery across the city.</p>
+      <sub><b>Next.js / Tailwind / Supabase / Vercel</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://tasktid.netlify.app/">TaskTide</a></h4>
+      <p>Student productivity in one place: notes, schedules and group assignments, instead of WhatsApp chaos.</p>
+      <sub><b>React / Firebase / Tailwind</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://certified-dadas.vercel.app/">Certified Dada</a></h4>
+      <p>Digital certificate signing that guarantees document authenticity and non-repudiation.</p>
+      <sub><b>React / Node.js / Cryptography</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://akilimo-mvp.vercel.app/">AkiLimo</a></h4>
+      <p>Agritech that gives farmers data-driven advice and yield predictions.</p>
+      <sub><b>Python / Data Analytics / Mobile</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+### Tech Stack
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,next,ts,js,tailwind,html,css,angular&theme=dark" /><br/>
+**Backend and Data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,php,laravel,java,rust,postgres,mysql,sqlite,supabase,firebase&theme=dark" /><br/>
+**Blockchain and Payments**<br/>
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
+<img src="https://img.shields.io/badge/Bitcoin_%2F_Lightning-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" />
+<img src="https://img.shields.io/badge/M--Pesa_Daraja-00A651?style=for-the-badge&logoColor=white" /><br/>
+**Mobile, DevOps and Design**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,docker,githubactions,vercel,netlify,railway,figma,git,github&theme=dark" />
+<img src="https://img.shields.io/badge/FlutterFlow-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### GitHub Stats
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=immaculate-munde&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=22C55E&text_color=C9D1D9&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=immaculate-munde&layout=donut&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=immaculate-munde&hide_border=true&background=0D1117&ring=22C55E&fire=4ADE80&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=4ADE80&sideLabels=4ADE80&dates=8B949E" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=immaculate-munde&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Contribution Graph
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=immaculate-munde&bg_color=0D1117&color=4ADE80&line=22C55E&point=FFFFFF&area=true&hide_border=true&title_color=4ADE80" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Right Now
+
+| | |
+|---|---|
+| **Building** | MissFit, the AI fit-analysis platform |
+| **Learning** | AI engineering, Bitcoin and Lightning, applied cryptography |
+| **Hacking** | Nairobi hackathons ([hack4freedom](https://github.com/immaculate-munde/hack4freedom), [HackVillage](https://github.com/immaculate-munde/HackVillage)) |
+| **Ask me about** | Next.js, Supabase, FastAPI, M-Pesa integrations, shipping MVPs fast |
+| **Looking for** | Teammates, mentors and problems worth solving in African fintech and AI |
+
+<br/>
+
+<sub>"Learning to code is learning to create and innovate; one line at a time."</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,50:14532D,100:0D1117&height=110&section=footer" />
+
+</div>
