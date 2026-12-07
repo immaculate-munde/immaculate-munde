@@ -1,47 +1,46 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14532D,100:22C55E&height=200&section=header&text=Immaculate%20Munde&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Full-stack%20%C2%B7%20Blockchain%20%C2%B7%20AI%20%C2%B7%20Nairobi&descSize=17&descAlignY=62&animation=fadeIn" alt="Immaculate Munde" />
+<img src="./assets/hero.png" alt="Immaculate Munde, full-stack, blockchain and AI developer in Nairobi" width="100%" />
 
 <a href="https://github.com/immaculate-munde">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=4ADE80&center=true&vCenter=true&width=720&lines=Welcome+to+my+GitHub+universe;Co-founder+and+CTO+at+MissFit+Tech;Turning+hard+problems+into+shipped+products;Building+African+fintech+and+AI+infrastructure" alt="Welcome to my GitHub universe" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Welcome+to+my+GitHub+universe;Co-founder+and+CTO+at+MissFit+Tech;Turning+hard+problems+into+shipped+products;Building+African+fintech+and+AI+infrastructure" alt="Welcome to my GitHub universe" />
 </a>
+
+<br/>
+
+<a href="https://mundeimmaculate.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/immaculate-munde/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://x.com/Imm9cul9t3"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://www.instagram.com/_.immaculat3_m._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://calendly.com/immaculate-munde"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" /></a>
+<a href="mailto:immaculatemunde@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
 <br/>
 
-<table align="center" width="100%">
+<table width="100%">
 <tr>
-<td width="48%" valign="top">
+<td width="50%" valign="top">
 
-### Hey everyone, I'm Immaculate
+### About me
 
 - Co-founder and CTO of [MissFit Tech](https://missfittech.com/), building AI-powered body measurements
 - BSc Mathematics and Computer Science student at JKUAT
 - Building web, mobile and blockchain products that solve real problems
 - Obsessed with African fintech rails and AI people can trust
 - Active in the Nairobi hackathon and tech community
-- Open to collaboration, mentorship and interesting problems
-
-<br/>
-
-<img src="https://img.shields.io/badge/Nairobi-Kenya-22C55E?style=flat-square" />
-<a href="https://github.com/immaculate-munde?tab=followers"><img src="https://img.shields.io/github/followers/immaculate-munde?style=flat-square&color=14532D&label=Followers" /></a>
-<a href="https://github.com/immaculate-munde?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-4ADE80?style=flat-square&logo=github&logoColor=black" /></a>
-
-<br/><br/>
-
-<a href="mailto:immaculatemunde@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/immaculate-munde/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/Imm9cul9t3"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
-<a href="https://www.instagram.com/_.immaculat3_m._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-<a href="https://mundeimmaculate.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=flat-square&logo=vercel&logoColor=black" /></a>
-<a href="https://calendly.com/immaculate-munde"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=flat-square&logo=calendly&logoColor=white" /></a>
 
 </td>
-<td width="52%" valign="middle" align="center">
+<td width="50%" valign="top">
 
-<img src="./assets/hero.svg" alt="Developer working at a desk" width="100%" />
+### Right now
+
+- **Building:** MissFit, the AI fit-analysis platform
+- **Learning:** AI engineering, Bitcoin and Lightning, applied cryptography
+- **Hacking:** Nairobi hackathons ([hack4freedom](https://github.com/immaculate-munde/hack4freedom), [HackVillage](https://github.com/immaculate-munde/HackVillage))
+- **Ask me about:** Next.js, Supabase, FastAPI, M-Pesa integrations, shipping MVPs fast
+- **Looking for:** teammates, mentors and problems worth solving
 
 </td>
 </tr>
@@ -121,12 +120,12 @@
 
 ### GitHub Stats
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=immaculate-munde&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=22C55E&text_color=C9D1D9&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=immaculate-munde&layout=donut&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=immaculate-munde&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=immaculate-munde&layout=donut&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=immaculate-munde&hide_border=true&background=0D1117&ring=22C55E&fire=4ADE80&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=4ADE80&sideLabels=4ADE80&dates=8B949E" />
+<img src="https://streak-stats.demolab.com?user=immaculate-munde&hide_border=true&background=0D1117&ring=A78BFA&fire=FB923C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E" />
 
 </div>
 
@@ -136,7 +135,7 @@
 
 ### Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=immaculate-munde&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+<img src="https://github-profile-trophy.vercel.app/?username=immaculate-munde&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
 
 </div>
 
@@ -146,28 +145,12 @@
 
 ### Contribution Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=immaculate-munde&bg_color=0D1117&color=4ADE80&line=22C55E&point=FFFFFF&area=true&hide_border=true&title_color=4ADE80" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Right Now
-
-| | |
-|---|---|
-| **Building** | MissFit, the AI fit-analysis platform |
-| **Learning** | AI engineering, Bitcoin and Lightning, applied cryptography |
-| **Hacking** | Nairobi hackathons ([hack4freedom](https://github.com/immaculate-munde/hack4freedom), [HackVillage](https://github.com/immaculate-munde/HackVillage)) |
-| **Ask me about** | Next.js, Supabase, FastAPI, M-Pesa integrations, shipping MVPs fast |
-| **Looking for** | Teammates, mentors and problems worth solving in African fintech and AI |
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=immaculate-munde&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FB923C&area=true&hide_border=true&title_color=A78BFA" />
 
 <br/>
 
 <sub>"Learning to code is learning to create and innovate; one line at a time."</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,50:14532D,100:0D1117&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4C1D95,100:0D1117&height=110&section=footer" />
 
 </div>
