@@ -114,18 +114,26 @@
 
 </div>
 
-<br/>
-
 <div align="center">
 
 ### GitHub Stats
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=immaculate-munde&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=immaculate-munde&layout=donut&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+</div>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimmaculate-munde&query=%24.public_repos&label=Public%20repos&color=7C3AED&labelColor=0D1117&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/immaculate-munde?label=Followers&color=7C3AED&labelColor=0D1117&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimmaculate-munde&query=%24.following&label=Following&color=7C3AED&labelColor=0D1117&style=for-the-badge" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=immaculate-munde&hide_border=true&background=0D1117&ring=A78BFA&fire=FB923C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E" />
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=immaculate-munde&theme=tokyonight" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=immaculate-munde&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=immaculate-munde&hide_border=true&background=0D1117&ring=A78BFA&fire=FB923C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E" />
+</p>
 
 </div>
 
@@ -135,17 +143,19 @@
 
 ### Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=immaculate-munde&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
-
 </div>
 
-<br/>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=immaculate-munde&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+</p>
 
 <div align="center">
 
 ### Contribution Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=immaculate-munde&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FB923C&area=true&hide_border=true&title_color=A78BFA" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/immaculate-munde/immaculate-munde/output/github-snake-dark.svg" alt="Contribution snake" />
+</p>
 
 <br/>
 
