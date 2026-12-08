@@ -99,20 +99,68 @@
 
 ### Tech Stack
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,next,ts,js,tailwind,html,css,angular&theme=dark" /><br/>
-**Backend and Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,php,laravel,java,rust,postgres,mysql,sqlite,supabase,firebase&theme=dark" /><br/>
-**Blockchain and Payments**<br/>
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-<img src="https://img.shields.io/badge/Bitcoin_%2F_Lightning-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" />
-<img src="https://img.shields.io/badge/M--Pesa_Daraja-00A651?style=for-the-badge&logoColor=white" /><br/>
-**Mobile, DevOps and Design**<br/>
-<img src="https://skillicons.dev/icons?i=flutter,docker,githubactions,vercel,netlify,railway,figma,git,github&theme=dark" />
-<img src="https://img.shields.io/badge/FlutterFlow-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-
 </div>
+
+<table width="100%">
+  <tr>
+    <td width="30%" valign="middle">
+      <br/>
+      <b>Frontend</b><br/>
+      <sub>Interfaces people enjoy using</sub>
+      <br/><br/>
+    </td>
+    <td width="70%" valign="middle">
+      <br/>
+      <img src="https://skillicons.dev/icons?i=react,next,ts,js,tailwind,html,css,angular&theme=dark" alt="Frontend technologies" />
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" valign="middle">
+      <br/>
+      <b>Backend and Data</b><br/>
+      <sub>APIs, databases and servers</sub>
+      <br/><br/>
+    </td>
+    <td width="70%" valign="middle">
+      <br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,php,laravel,java,rust,postgres,mysql,sqlite,supabase,firebase&theme=dark&perline=7" alt="Backend and data technologies" />
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" valign="middle">
+      <br/>
+      <b>Blockchain and Payments</b><br/>
+      <sub>On-chain logic and African payment rails</sub>
+      <br/><br/>
+    </td>
+    <td width="70%" valign="middle">
+      <br/>
+      <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+      <img src="https://img.shields.io/badge/Bitcoin_%2F_Lightning-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Bitcoin and Lightning" />
+      <img src="https://img.shields.io/badge/M--Pesa_Daraja-00A651?style=for-the-badge&logoColor=white" alt="M-Pesa Daraja" />
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" valign="middle">
+      <br/>
+      <b>Mobile, DevOps and Design</b><br/>
+      <sub>Shipping, deploying and designing</sub>
+      <br/><br/>
+    </td>
+    <td width="70%" valign="middle">
+      <br/>
+      <img src="https://skillicons.dev/icons?i=flutter,docker,githubactions,vercel,netlify,railway,figma,git,github&theme=dark&perline=9" alt="Mobile, DevOps and design tools" /><br/><br/>
+      <img src="https://img.shields.io/badge/FlutterFlow-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="FlutterFlow" />
+      <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <div align="center">
 
@@ -120,11 +168,7 @@
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimmaculate-munde&query=%24.public_repos&label=Public%20repos&color=7C3AED&labelColor=0D1117&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/immaculate-munde?label=Followers&color=7C3AED&labelColor=0D1117&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimmaculate-munde&query=%24.following&label=Following&color=7C3AED&labelColor=0D1117&style=for-the-badge" />
-</p>
+
 
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=immaculate-munde&theme=tokyonight" />
@@ -135,32 +179,10 @@
   <img src="https://streak-stats.demolab.com?user=immaculate-munde&hide_border=true&background=0D1117&ring=A78BFA&fire=FB923C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E" />
 </p>
 
-</div>
-
 <br/>
 
 <div align="center">
 
-### Trophies
-
-</div>
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=immaculate-munde&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+  <sub>"Learning to code is learning to create and innovate; one line at a time."</sub>
 </p>
-
-<div align="center">
-
-### Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/immaculate-munde/immaculate-munde/output/github-snake-dark.svg" alt="Contribution snake" />
-</p>
-
-<br/>
-
-<sub>"Learning to code is learning to create and innovate; one line at a time."</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4C1D95,100:0D1117&height=110&section=footer" />
-
-</div>
